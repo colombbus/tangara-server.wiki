@@ -11,8 +11,9 @@
   Or it is possible to run [Composer-Setup.exe](https://getcomposer.org/Composer-Setup.exe)
   * but files are installed in `C:\ProgramData\ComposerSetup\bin`
 * Add openssl : 
-  * Find php.ini (C:\wamp\bin\php\php5.x.xx) and locate lines `php_openssl.dll` and remove `;`
+  * Find `php.ini` (C:\wamp\bin\php\php5.x.xx) and locate lines `php_openssl.dll` and remove `;`
 
 # Upgrade vendors
 ## with `composer.phar`
-more [informations](http://symfony.com/fr/doc/current/book/installation.html#installation-updating-vendors)
+  * `php composer.phar update`
+ more [informations](http://symfony.com/fr/doc/current/book/installation.html#installation-updating-vendors)
