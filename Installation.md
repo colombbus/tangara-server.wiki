@@ -5,6 +5,6 @@
 C:\Users\username>cd C:\bin
 C:\bin>php -r "readfile('https://getcomposer.org/installer');" | php
 
-# Upgrade vendors :
+# Upgrade vendors
 ## with `composer.phar`
 http://symfony.com/fr/doc/current/book/installation.html#installation-updating-vendors
