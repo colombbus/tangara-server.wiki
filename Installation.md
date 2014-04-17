@@ -2,8 +2,8 @@
 ## Windows
 * set PHP home in environmental variables
 * run :
-C:\Users\username>cd C:\bin
-C:\bin>php -r "readfile('https://getcomposer.org/installer');" | php
+`C:\Users\username>cd C:\bin`
+`C:\bin>php -r "readfile('https://getcomposer.org/installer');" | php`
 
 # Upgrade vendors
 ## with `composer.phar`
