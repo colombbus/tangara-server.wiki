@@ -8,6 +8,7 @@
 `C:\Users\username>cd C:\bin`
 
 `C:\bin>php -r "readfile('https://getcomposer.org/installer');" | php`
+
   Or it is possible to run [Composer-Setup.exe](https://getcomposer.org/Composer-Setup.exe)
   * but files are installed in `C:\ProgramData\ComposerSetup\bin`
 * Add openssl : 
