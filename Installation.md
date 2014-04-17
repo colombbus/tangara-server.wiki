@@ -1,6 +1,7 @@
 # Get composer
 ## Windows
 * set PHP home in environmental variables
+  *  jqmlk
 * run :
 `C:\Users\username>cd C:\bin`
 
