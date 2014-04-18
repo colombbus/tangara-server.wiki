@@ -16,6 +16,7 @@
 
 ## Upgrade vendors
 ### with `composer.phar`
-  * `php composer.phar update`
+  * Open a console and find the right directory like `cd C:\tangara-ui`
+  * Then `php composer.phar update`
 
 More informations about `composer.phar` and `vendor` [here](http://symfony.com/fr/doc/current/book/installation.html#installation-updating-vendors)
