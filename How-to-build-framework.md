@@ -18,4 +18,4 @@
 ### with `composer.phar`
   * `php composer.phar update`
 
-It's possible to find more informations [here](http://symfony.com/fr/doc/current/book/installation.html#installation-updating-vendors)
+More informations about `composer.phar` and `vendor` [here](http://symfony.com/fr/doc/current/book/installation.html#installation-updating-vendors)
