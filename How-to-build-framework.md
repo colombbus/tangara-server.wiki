@@ -14,6 +14,8 @@
   * Find `php.ini` (C:\wamp\bin\php\php5.x.xx) 
   * uncomment `php_openssl.dll` by removing `;`
 
+More informations about `composer.phar` and `vendor` [here](http://symfony.com/fr/doc/current/book/installation.html#installation-updating-vendors)
+
 ## Upgrade vendors
 ### with `composer.phar`
   * Open a console and find the right directory like `cd C:\tangara-ui`
@@ -25,5 +27,3 @@
 
 ### Update Doctrine schema
   * `php app/console doctrine:update:schema --force`
-
-More informations about `composer.phar` and `vendor` [here](http://symfony.com/fr/doc/current/book/installation.html#installation-updating-vendors)
