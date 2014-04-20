@@ -19,4 +19,11 @@
   * Open a console and find the right directory like `cd C:\tangara-ui`
   * Then `php composer.phar update`
 
+## DB
+### Create a DB ie PHPmyAdmin
+  * create a DB named "tangarajs"
+
+### Update Doctrine schema
+  * `php app/console doctrine:update:schema --force`
+
 More informations about `composer.phar` and `vendor` [here](http://symfony.com/fr/doc/current/book/installation.html#installation-updating-vendors)
