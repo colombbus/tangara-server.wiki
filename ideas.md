@@ -1,0 +1,1 @@
+  * thumbnails system for users like [this](http://www.blogcdn.com/www.joystiq.com/media/2006/10/mii.swf)
