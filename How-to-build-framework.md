@@ -33,3 +33,6 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
 ### Update Doctrine schema
   * `php app/console doctrine:update:schema --force`
+
+## Create super admin
+  * `php app/console fos:user:create --super-admin`
