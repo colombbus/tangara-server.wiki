@@ -33,7 +33,7 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 ## Auto install
   * run `http://localhost/tangara-server/web/config.php`
 
-## Manual install)
+## Manual install
 
 ### Create a DB ie PHPmyAdmin
   * Create a DB (ie `tangaradb`)
