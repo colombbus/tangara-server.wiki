@@ -1,5 +1,7 @@
 # Installation
+
 ## Get composer
+
 ### Linux
   * run the command : 
   * `curl -sS https://getcomposer.org/installer | php`
@@ -23,11 +25,13 @@
 More informations about `composer.phar` and `vendor` [here](http://symfony.com/fr/doc/current/book/installation.html#installation-updating-vendors)
 
 ## Upgrade vendors
+
 ### with `composer.phar`
   * Open a console and find the right directory like `cd C:\tangara-server`
   * Then `php composer.phar update`
 
 ## DB
+
 ### Create a DB ie PHPmyAdmin
   * create a DB named "tangaradb"
 
@@ -36,13 +40,18 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
 ### Create super admin
   * `php app/console fos:user:create --super-admin`
+
 ### Translations 
+
   * `php app/console translation:update --force fr TangaraCoreBundle`
+
 ### Export assets
+
   * `php app/console assets:install`
 
 ### In Tangara-client 
-create 'config.json' in js/resources/ based on 'config.json.dist'
+
+  * Create 'config.json' in js/resources/ based on 'config.json.dist'
 
 ### Wamp tweaks 
-remove the .htaccess in tangara-server/web
+  * Remove the .htaccess in tangara-server/web
