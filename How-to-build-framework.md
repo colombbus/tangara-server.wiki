@@ -32,7 +32,7 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
   * create a DB named "tangarajs"
 
 ### Update Doctrine schema
-  * `php app/console doctrine:update:schema --force`
+  * `php app/console doctrine:schema:update --force`
 
 ## Create super admin
   * `php app/console fos:user:create --super-admin`
