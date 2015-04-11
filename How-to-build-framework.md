@@ -24,7 +24,7 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
 ## Upgrade vendors
 ### with `composer.phar`
-  * Open a console and find the right directory like `cd C:\tangara-ui`
+  * Open a console and find the right directory like `cd C:\tangara-server`
   * Then `php composer.phar update`
 
 ## DB
