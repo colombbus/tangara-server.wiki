@@ -36,6 +36,10 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
 ## Create super admin
   * `php app/console fos:user:create --super-admin`
+## Get Translations 
+  * `php app/console translation:update --force fr TangaraCoreBundle`
+## Export assets
+  * `php app/console assets:install`
 
 ## In Tangara-client 
 create 'config.json' in js/resources/ based on 'config.json.dist'
