@@ -1,9 +1,6 @@
 # Installation
 
 ##  Get composer
-  - reg
-  - reg
-
 
 ### Linux
   * run the command : 
