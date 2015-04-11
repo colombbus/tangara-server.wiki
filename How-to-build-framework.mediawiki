@@ -1,8 +1,8 @@
 # Installation
 
 ##  Get composer
-  + reg
-  + reg
+  - reg
+  - reg
 
 
 ### Linux
