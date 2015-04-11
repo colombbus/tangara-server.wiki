@@ -51,7 +51,7 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
 ### In Tangara-client 
 
-  * Create 'config.json' in js/resources/ based on 'config.json.dist'
+  * Create `'config.json'` in `js/resources/` based on `'config.json.dist'`
 
 ### Wamp tweaks 
-  * Remove the .htaccess in tangara-server/web
+  * Remove the `.htaccess` in `tangara-server/web`
