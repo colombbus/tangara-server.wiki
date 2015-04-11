@@ -30,10 +30,13 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
   * Open a console and find the right directory like `cd C:\tangara-server`
   * Then `php composer.phar update`
 
-## DB
+## Auto install
+  * run `http://localhost/tangara-server/web/config.php`
+
+## Manual install)
 
 ### Create a DB ie PHPmyAdmin
-  * create a DB named "tangaradb"
+  * Create a DB (ie `tangaradb`)
 
 ### Update Doctrine schema
   * `php app/console doctrine:schema:update --force`
@@ -51,7 +54,7 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
 ### In Tangara-client 
 
-  * Create `'config.json'` in `js/resources/` based on `'config.json.dist'`
+  * Create `config.json` in `js/resources/` based on `config.json.dist`
 
 ### Wamp tweaks 
   * Remove the `.htaccess` in `tangara-server/web`
