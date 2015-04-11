@@ -29,10 +29,16 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
 ## DB
 ### Create a DB ie PHPmyAdmin
-  * create a DB named "tangarajs"
+  * create a DB named "tangaradb"
 
 ### Update Doctrine schema
   * `php app/console doctrine:schema:update --force`
 
 ## Create super admin
   * `php app/console fos:user:create --super-admin`
+
+## In Tangara-client 
+create 'config.json' in js/resources/ based on 'config.json.dist'
+
+## Wamp tweaks 
+remove the .htaccess in tangara-server/web
