@@ -1,8 +1,9 @@
 # Installation
 
-  - Get composer
-    * phase
-    * phase
+##  Get composer
+  + reg
+  + reg
+
 
 ### Linux
   * run the command : 
