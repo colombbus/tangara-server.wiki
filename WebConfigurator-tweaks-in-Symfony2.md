@@ -7,6 +7,7 @@
        - check -> to MyBundle\checkAction()
        - step...
        - final...
+
 ## Add step
   - Create a repository `WebConfigurator` in `MyBundle`
   - Create repositories `WebConfigurator\Step` and `WebConfigurator\Form`
