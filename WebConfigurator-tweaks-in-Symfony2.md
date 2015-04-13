@@ -10,6 +10,12 @@
 
 ## Add step
   - Create a repository `WebConfigurator` in `MyBundle`
-  - Create repositories `WebConfigurator\Step` and `WebConfigurator\Form`
+  - Create repositories `WebConfigurator\Step` and `WebConfigurator\Form` and copy in that \Step & \Form sample like and tweak it to fit to your needs :
+    - `Sensio\Bundle\DistributionBundle\Configurator\Step\Secretstep.php`
+    - `Sensio\Bundle\DistributionBundle\Configurator\Form\SecretstepType.php`
+  - Instanciate the new step in a `boot function` in main function `MyBundle.php`
+  - Create a new view in `Resources\Configurator\Step`
 
 ## Overriding Configurator templates
+  - Insert in our WebController for stepAction a line to replace in getTemplate() by our template : 
+     - `$renderTemplate = str_replace("SensioDistributionBundle", "TangaraCoreBundle", $step->getTemplate());`
