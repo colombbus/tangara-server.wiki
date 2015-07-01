@@ -9,6 +9,7 @@
   * Prepare informations like DB password, mail of server admin, etc.
 
 ### Windows
+* WARNING : NO ACCENT IN DIRECTORY PATH
 * Set PHP home in Environmental variables
   * Computer > Properties > Systems settings > Environment variables
   * Then add to `PATH` : `C:\wamp\bin\php\php5.x.xx`
@@ -58,7 +59,7 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
 ### In Tangara-client 
 
-  * Create `config.json` in `js/resources/` based on `config.json.dist`
+  * Create `config.json` in `js/tangara/resources/` based on `config.json.dist`
 
 ### Wamp tweaks 
   * Remove the `.htaccess` in `tangara-server/web`
