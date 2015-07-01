@@ -35,10 +35,11 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
 ## Manual install
 
-### Create a DB with php
+### Create a DB 
+####with php
   * `php app/console doctrine:database:create`
 
-### Create a DB ie PHPmyAdmin
+#### ie PHPmyAdmin
   * Create a DB (ie `tangaradb`)
 
 ### Update Doctrine schema
