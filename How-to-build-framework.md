@@ -44,10 +44,10 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
   * Create a DB (ie `tangaradb`)
 
 ### Update Doctrine schema
-  * `php app/console doctrine:schema:update --force`
+  * `php app\console doctrine:schema:update --force`
 
 ### Create super admin
-  * `php app/console fos:user:create --super-admin`
+  * `php app\console fos:user:create --super-admin`
 
 ### Translations 
 
