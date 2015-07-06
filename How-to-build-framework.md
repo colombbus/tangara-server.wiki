@@ -31,7 +31,7 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
   * Open a console and find the right directory like `cd C:\tangara-server`
   * Then `php composer.phar update`
 
-## Auto install
+## Auto install (beta version)
   * run `http://localhost/tangara-server/web/config.php`
 
 ## Manual install
