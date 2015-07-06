@@ -3,7 +3,7 @@
 ##  Get composer
 
 ### Linux
-  * run the command : 
+  * In main directory `tangara-server`, run the command : 
   * `curl -sS https://getcomposer.org/installer | php`
   * then `php composer.phar install`
   * Prepare informations like DB password, mail of server admin, etc.
