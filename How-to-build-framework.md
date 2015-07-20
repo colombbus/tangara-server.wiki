@@ -75,10 +75,9 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
     2. Then (no copy/paste working again !) write path to tangara-server (with \ symbol)
 
-      ie : `C:\Users\<USERNAME>\Documents\NetbeansProject\tangara-server `
+      ie : `C:\Users\<USERNAME>\Documents\NetBeansProjects\tangara-server `
 
     3. Then open `C:\wamp\alias\tangara-server.conf` and add at the end: 
-
 
 	<IfDefine APACHE24>
 	   Require local
@@ -89,7 +88,6 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 		  Allow from localhost ::1 127.0.0.1
 		</IfDefine>
 	</Directory>
-
 
 #### Alias `tangara-client`
   * Do the same as `tangara-server̀` alias
