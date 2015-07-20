@@ -88,7 +88,6 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
           Deny from all
           Allow from localhost ::1 127.0.0.1
         </IfDefine>
-    </Directory>
 
 
 #### Alias `tangara-client`
