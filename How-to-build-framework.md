@@ -78,7 +78,6 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
       ie : `C:\Users\<USERNAME>\Documents\NetbeansProject\tangara-server `
 
     3. Then open `C:\wamp\alias\tangara-server.conf` and add at the end: 
-
 	<IfDefine APACHE24>
 	   Require local
 	</IfDefine>
