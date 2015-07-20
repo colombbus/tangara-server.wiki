@@ -82,7 +82,7 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
     `<IfDefine APACHE24>`
 
-       Require local
+       `Require local`
 
     `</IfDefine>`
 
