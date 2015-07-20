@@ -68,24 +68,25 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
   * Remove the `.htaccess` in `tangara-server/web`
 
 #### Alias `tangara-server`
-`Alias /tangara-server/ "C:\wamp\www\tangara-server/"
 
-<Directory "C:\wamp\www\tangara-server/">
-   Options Indexes FollowSymLinks MultiViews
-   AllowOverride all
-  <IfDefine APACHE24>
-    Require local
-  </IfDefine>
-  <IfDefine !APACHE24>
-    Order Deny,Allow
-      Deny from all
-      Allow from localhost ::1 127.0.0.1
-    </IfDefine>
+	Alias /tangara-server/ "C:\wamp\www\tangara-server/"
 
-php_value session.save_path C:\wamp\www\tangara-server\web\fonts
-        php_value session.gc_probability 1
-        php_value session.gc_divisor 100
-        php_value session.gc_maxlifetime 10800
+	<Directory "C:\wamp\www\tangara-server/">
+	   Options Indexes FollowSymLinks MultiViews
+	   AllowOverride all
+	  <IfDefine APACHE24>
+		Require local
+	  </IfDefine>
+	  <IfDefine !APACHE24>
+		Order Deny,Allow
+		  Deny from all
+		  Allow from localhost ::1 127.0.0.1
+		</IfDefine>
 
-</Directory>`
+	php_value session.save_path C:\wamp\www\tangara-server\web\fonts
+		    php_value session.gc_probability 1
+		    php_value session.gc_divisor 100
+		    php_value session.gc_maxlifetime 10800
+
+	</Directory>
 
