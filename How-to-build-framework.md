@@ -79,14 +79,15 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
     3. Then open `C:\wamp\alias\tangara-server.conf` and add at the end before </Directory>: 
 
-	<IfDefine APACHE24>
-	   Require local
-	</IfDefine>
-	  <IfDefine !APACHE24>
-		Order Deny,Allow
-		  Deny from all
-		  Allow from localhost ::1 127.0.0.1
-		</IfDefine>
+    <IfDefine APACHE24>
+       Require local
+    </IfDefine>
+      <IfDefine !APACHE24>
+        Order Deny,Allow
+          Deny from all
+          Allow from localhost ::1 127.0.0.1
+        </IfDefine>
+    </Directory>
 
 #### Alias `tangara-client`
   * Do the same as `tangara-server̀` alias
