@@ -69,11 +69,16 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
 #### Alias `tangara-server`
 
-	Alias /tangara-server/ "C:\wamp\www\tangara-server/"
+  * Important : create first with menu option > notification area in taskbar > Left click on 'W' icon > Apache > Directory alias > Add an alias
 
-	<Directory "C:\wamp\www\tangara-server/">
-	   Options Indexes FollowSymLinks MultiViews
-	   AllowOverride all
+    1. Write 'tangara-server' (no copy/paste working)
+
+    2. Then (no copy/paste working again !) write path to tangara-server (with \ symbol)
+
+ie : `C:\Users\<USERNAME>\Documents\NetbeansProject\tangara-server`
+
+    3. Then open `C:\wamp\alias\tangara-server.conf` and add at the end: 
+
 	  <IfDefine APACHE24>
 		Require local
 	  </IfDefine>
@@ -82,11 +87,7 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 		  Deny from all
 		  Allow from localhost ::1 127.0.0.1
 		</IfDefine>
-
-	php_value session.save_path C:\wamp\www\tangara-server\web\fonts
-		    php_value session.gc_probability 1
-		    php_value session.gc_divisor 100
-		    php_value session.gc_maxlifetime 10800
-
 	</Directory>
 
+#### Alias `tangara-client`
+  * Do the same as `tangara-server̀` alias
