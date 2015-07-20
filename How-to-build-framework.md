@@ -81,19 +81,12 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
 
     `<IfDefine APACHE24>`
-
        `Require local`
-
     `</IfDefine>`
-
       `<IfDefine !APACHE24>`
-
         Order Deny,Allow
-
           Deny from all
-
           Allow from localhost ::1 127.0.0.1
-
         `</IfDefine>`
 
 
