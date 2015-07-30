@@ -40,7 +40,7 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 ####with php
   * `php app/console doctrine:database:create`
 
-#### PHPmyAdmin
+#### with PHPmyAdmin
   * Create a DB (i.e. `tangaradb`)
 
 ### Update Doctrine schema
