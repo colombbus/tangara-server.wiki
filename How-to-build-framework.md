@@ -77,7 +77,19 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
       ie : `C:\Users\<USERNAME>\Documents\NetBeansProjects\tangara-server `
 
-    3. Then open `C:\wamp\alias\tangara-server.conf` and edit it into: http://pastebin.com/DLkP9CKs
+    3. Then open `C:\wamp\alias\tangara-server.conf` and edit it into: 
+
+http://pastebin.com/DLkP9CKs
+
+or 
+
+Alias /tangara-server/ "C:\Users\<USERNAME>\Documents\NetBeansProjects\tangara-server/"
+ 
+<Directory "C:\Users\<USERNAME>\Documents\NetBeansProjects\tangara-server/">
+        Options Indexes FollowSymLinks MultiViews
+        AllowOverride None
+        Require all granted
+</Directory>
 
       
 #### Alias `tangara-client`
