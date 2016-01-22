@@ -43,6 +43,9 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 #### with PHPmyAdmin
   * Create a DB (i.e. `tangaradb`)
 
+### Init ACL
+  * `php app/console init:acl`
+
 ### Update Doctrine schema
   * `php app/console doctrine:schema:update --force`
 
